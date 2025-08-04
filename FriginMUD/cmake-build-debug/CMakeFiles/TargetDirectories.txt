@@ -1,0 +1,3 @@
+/home/dark_soul_dragon/CLionProjects/FriginMUD/cmake-build-debug/CMakeFiles/untitled.dir
+/home/dark_soul_dragon/CLionProjects/FriginMUD/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/dark_soul_dragon/CLionProjects/FriginMUD/cmake-build-debug/CMakeFiles/rebuild_cache.dir
